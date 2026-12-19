@@ -1,46 +1,6 @@
 [
     {
-        "state": "setup",
-        "strategy": "20EMA",
-        "score": 70,
-        "grade": "A",
-        "setups": {
-            "20EMA": 70
-        },
-        "setup_meta": {
-            "20EMA": {
-                "ema20": 469.51,
-                "ema_low_distance_pct": -0.32,
-                "close_location_pct": 72.9,
-                "ema20_slope_5d_pct": 0.9,
-                "score_components": {
-                    "volume_dry_up": 3.9,
-                    "rs_line_improvement": 10.0,
-                    "candle_recovery": 21.4,
-                    "ema_touch_precision": 19.8,
-                    "ema20_slope": 4.5,
-                    "trend_extension": 10.0,
-                    "total": 70
-                }
-            }
-        },
-        "msg": "[20EMA] 셋업 구조 형성",
-        "last_seen": "2026-12-16",
-        "signal_date": "2026-12-14",
-        "entry_trigger": 478.32,
-        "stop_loss": 453.15,
-        "sl": 453.15,
-        "action_rvol_min": 0.9,
-        "engine_version": "2.5",
-        "symbol": "AMGN",
-        "price": 466.9100036621094,
-        "rvol": 1.24,
-        "rs_rating": 96.3,
-        "mcap": 255.28,
-        "scan_ts_utc": "2026-12-18T02:16:47+00:00"
-    },
-    {
-        "state": "action",
+        "state": "working",
         "strategy": "20EMA",
         "score": 72,
         "grade": "A",
@@ -64,7 +24,7 @@
                 }
             }
         },
-        "msg": "[20EMA] 진입 트리거 돌파 · 일간 RVOL 1.05",
+        "msg": "[20EMA] 진입 구간 통과 · 추세 진행",
         "last_seen": "2026-12-15",
         "signal_date": "2026-12-15",
         "entry_trigger": 196.66,
@@ -73,116 +33,14 @@
         "action_rvol_min": 0.9,
         "engine_version": "2.5",
         "symbol": "ANET",
-        "price": 204.11000061035156,
-        "rvol": 1.0,
-        "rs_rating": 87.3,
-        "mcap": 277.53,
-        "scan_ts_utc": "2026-12-18T02:16:47+00:00",
+        "price": 219.6699981689453,
+        "rvol": 1.11,
+        "rs_rating": 94.2,
+        "mcap": 285.78,
+        "scan_ts_utc": "2026-12-19T02:06:12+00:00",
         "action_date": "2026-12-17",
         "triggered_price": 204.11,
         "daily_rvol": 1.05
-    },
-    {
-        "state": "setup",
-        "strategy": "MTF",
-        "score": 63,
-        "grade": "B",
-        "setups": {
-            "MTF": 63
-        },
-        "setup_meta": {
-            "MTF": {
-                "max_runup_40d_pct": 19.8,
-                "flag_range_10d_pct": 6.42,
-                "drawdown_from_40d_high_pct": 1.42,
-                "mtf_rs_threshold": 80,
-                "score_components": {
-                    "volume_dry_up": 1.4,
-                    "rs_line_improvement": 10.0,
-                    "flag_tightness": 22.3,
-                    "high_proximity": 15.0,
-                    "runup_strength": 1.2,
-                    "price_ema_extension": 8.0,
-                    "ema_trend_spread": 5.5,
-                    "total": 63
-                }
-            }
-        },
-        "msg": "[MTF] 셋업 구조 형성",
-        "last_seen": "2026-12-16",
-        "signal_date": "2026-12-14",
-        "entry_trigger": 160.82,
-        "stop_loss": 149.43,
-        "sl": 149.43,
-        "action_rvol_min": 1.2,
-        "engine_version": "2.5",
-        "symbol": "AWK",
-        "price": 152.97000122070312,
-        "rvol": 1.22,
-        "rs_rating": 84.2,
-        "mcap": 30.58,
-        "scan_ts_utc": "2026-12-18T02:16:47+00:00"
-    },
-    {
-        "state": "failed",
-        "strategy": "20EMA",
-        "score": 73,
-        "grade": "A",
-        "setups": {
-            "20EMA": 73,
-            "MTF": 64
-        },
-        "setup_meta": {
-            "20EMA": {
-                "ema20": 95.04,
-                "ema_low_distance_pct": 0.79,
-                "close_location_pct": 97.7,
-                "ema20_slope_5d_pct": 1.71,
-                "score_components": {
-                    "volume_dry_up": 4.2,
-                    "rs_line_improvement": 10.0,
-                    "candle_recovery": 25.0,
-                    "ema_touch_precision": 16.4,
-                    "ema20_slope": 8.6,
-                    "trend_extension": 8.9,
-                    "total": 73
-                }
-            },
-            "MTF": {
-                "max_runup_40d_pct": 19.8,
-                "flag_range_10d_pct": 8.19,
-                "drawdown_from_40d_high_pct": 0.13,
-                "mtf_rs_threshold": 80,
-                "score_components": {
-                    "volume_dry_up": 6.3,
-                    "rs_line_improvement": 10.0,
-                    "flag_tightness": 18.9,
-                    "high_proximity": 15.0,
-                    "runup_strength": 1.2,
-                    "price_ema_extension": 8.0,
-                    "ema_trend_spread": 4.1,
-                    "total": 64
-                }
-            }
-        },
-        "msg": "구조 손절가 이탈",
-        "last_seen": "2026-11-05",
-        "signal_date": "2026-11-04",
-        "entry_trigger": 101.69,
-        "stop_loss": 91.73,
-        "sl": 91.73,
-        "action_rvol_min": 0.9,
-        "engine_version": "2.5",
-        "symbol": "BBY",
-        "price": 93.37000274658203,
-        "rvol": 1.42,
-        "rs_rating": 81.1,
-        "mcap": 19.5,
-        "scan_ts_utc": "2026-12-18T02:16:47+00:00",
-        "action_date": "2026-11-10",
-        "triggered_price": 106.28,
-        "daily_rvol": 1.16,
-        "failed_date": "2026-12-15"
     },
     {
         "state": "working",
@@ -218,71 +76,14 @@
         "action_rvol_min": 0.9,
         "engine_version": "2.5",
         "symbol": "BIIB",
-        "price": 298.8599853515625,
-        "rvol": 1.09,
-        "rs_rating": 98.2,
-        "mcap": 43.83,
-        "scan_ts_utc": "2026-12-18T02:16:47+00:00",
+        "price": 296.5199890136719,
+        "rvol": 1.15,
+        "rs_rating": 98.0,
+        "mcap": 44.16,
+        "scan_ts_utc": "2026-12-19T02:06:12+00:00",
         "action_date": "2026-11-24",
         "triggered_price": 256.71,
         "daily_rvol": 1.08
-    },
-    {
-        "state": "setup",
-        "strategy": "MTF",
-        "score": 65,
-        "grade": "B",
-        "setups": {
-            "20EMA": 61,
-            "MTF": 65
-        },
-        "setup_meta": {
-            "20EMA": {
-                "ema20": 366.51,
-                "ema_low_distance_pct": -0.23,
-                "close_location_pct": 13.7,
-                "ema20_slope_5d_pct": 1.81,
-                "score_components": {
-                    "volume_dry_up": 11.9,
-                    "rs_line_improvement": 10.0,
-                    "candle_recovery": 0.0,
-                    "ema_touch_precision": 20.0,
-                    "ema20_slope": 9.1,
-                    "trend_extension": 10.0,
-                    "total": 61
-                }
-            },
-            "MTF": {
-                "max_runup_40d_pct": 27.2,
-                "flag_range_10d_pct": 8.78,
-                "drawdown_from_40d_high_pct": 6.13,
-                "mtf_rs_threshold": 80,
-                "score_components": {
-                    "volume_dry_up": 13.0,
-                    "rs_line_improvement": 10.0,
-                    "flag_tightness": 17.7,
-                    "high_proximity": 11.1,
-                    "runup_strength": 6.2,
-                    "price_ema_extension": 0.9,
-                    "ema_trend_spread": 6.4,
-                    "total": 65
-                }
-            }
-        },
-        "msg": "[MTF] 셋업 구조 형성",
-        "last_seen": "2026-12-16",
-        "signal_date": "2026-12-14",
-        "entry_trigger": 393.33,
-        "stop_loss": 355.51,
-        "sl": 355.51,
-        "action_rvol_min": 1.2,
-        "engine_version": "2.5",
-        "symbol": "CBOE",
-        "price": 363.54998779296875,
-        "rvol": 0.79,
-        "rs_rating": 97.7,
-        "mcap": 38.0,
-        "scan_ts_utc": "2026-12-18T02:16:47+00:00"
     },
     {
         "state": "setup",
@@ -318,11 +119,11 @@
         "action_rvol_min": 0.9,
         "engine_version": "2.5",
         "symbol": "CCI",
-        "price": 87.77999877929688,
-        "rvol": 0.66,
-        "rs_rating": 83.0,
-        "mcap": 37.49,
-        "scan_ts_utc": "2026-12-18T02:16:47+00:00"
+        "price": 88.11000061035156,
+        "rvol": 0.88,
+        "rs_rating": 84.7,
+        "mcap": 38.31,
+        "scan_ts_utc": "2026-12-19T02:06:12+00:00"
     },
     {
         "state": "working",
@@ -375,17 +176,17 @@
         "action_rvol_min": 0.9,
         "engine_version": "2.5",
         "symbol": "CHD",
-        "price": 109.97000122070312,
-        "rvol": 1.16,
-        "rs_rating": 92.3,
-        "mcap": 25.88,
-        "scan_ts_utc": "2026-12-18T02:16:47+00:00",
+        "price": 109.63999938964844,
+        "rvol": 1.12,
+        "rs_rating": 89.7,
+        "mcap": 26.06,
+        "scan_ts_utc": "2026-12-19T02:06:12+00:00",
         "action_date": "2026-12-03",
         "triggered_price": 113.48,
         "daily_rvol": 1.27
     },
     {
-        "state": "setup",
+        "state": "failed",
         "strategy": "MTF",
         "score": 84,
         "grade": "A",
@@ -426,7 +227,7 @@
                 }
             }
         },
-        "msg": "[MTF] 셋업 구조 형성",
+        "msg": "셋업 구조 손절가 이탈",
         "last_seen": "2026-12-16",
         "signal_date": "2026-12-14",
         "entry_trigger": 116.25,
@@ -435,113 +236,12 @@
         "action_rvol_min": 1.2,
         "engine_version": "2.5",
         "symbol": "CLX",
-        "price": 109.2699966430664,
-        "rvol": 0.71,
-        "rs_rating": 95.1,
-        "mcap": 13.17,
-        "scan_ts_utc": "2026-12-18T02:16:47+00:00"
-    },
-    {
-        "state": "failed",
-        "strategy": "20EMA",
-        "score": 65,
-        "grade": "B",
-        "setups": {
-            "20EMA": 65
-        },
-        "setup_meta": {
-            "20EMA": {
-                "ema20": 1072.21,
-                "ema_low_distance_pct": 0.29,
-                "close_location_pct": 52.4,
-                "ema20_slope_5d_pct": 1.2,
-                "score_components": {
-                    "volume_dry_up": 8.1,
-                    "rs_line_improvement": 10.0,
-                    "candle_recovery": 11.2,
-                    "ema_touch_precision": 20.0,
-                    "ema20_slope": 6.0,
-                    "trend_extension": 10.0,
-                    "total": 65
-                }
-            }
-        },
-        "msg": "셋업 구조 손절가 이탈",
-        "last_seen": "2026-12-10",
-        "signal_date": "2026-12-09",
-        "entry_trigger": 1088.76,
-        "stop_loss": 1034.85,
-        "sl": 1034.85,
-        "action_rvol_min": 0.9,
-        "engine_version": "2.5",
-        "symbol": "COST",
-        "price": 1013.510009765625,
-        "rvol": 1.01,
-        "rs_rating": 86.7,
-        "mcap": 452.54,
-        "scan_ts_utc": "2026-12-18T02:16:47+00:00",
-        "failed_date": "2026-12-15"
-    },
-    {
-        "state": "failed",
-        "strategy": "20EMA",
-        "score": 74,
-        "grade": "A",
-        "setups": {
-            "20EMA": 74,
-            "MTF": 66
-        },
-        "setup_meta": {
-            "20EMA": {
-                "ema20": 445.11,
-                "ema_low_distance_pct": 0.98,
-                "close_location_pct": 100.0,
-                "ema20_slope_5d_pct": 1.64,
-                "score_components": {
-                    "volume_dry_up": 5.8,
-                    "rs_line_improvement": 10.0,
-                    "candle_recovery": 25.0,
-                    "ema_touch_precision": 14.9,
-                    "ema20_slope": 8.2,
-                    "trend_extension": 9.7,
-                    "total": 74
-                }
-            },
-            "MTF": {
-                "max_runup_40d_pct": 18.2,
-                "flag_range_10d_pct": 7.72,
-                "drawdown_from_40d_high_pct": 3.1,
-                "mtf_rs_threshold": 80,
-                "score_components": {
-                    "volume_dry_up": 7.7,
-                    "rs_line_improvement": 10.0,
-                    "flag_tightness": 19.8,
-                    "high_proximity": 14.9,
-                    "runup_strength": 0.2,
-                    "price_ema_extension": 8.0,
-                    "ema_trend_spread": 5.1,
-                    "total": 66
-                }
-            }
-        },
-        "msg": "구조 손절가 이탈",
-        "last_seen": "2026-12-02",
-        "signal_date": "2026-12-02",
-        "entry_trigger": 465.6,
-        "stop_loss": 429.6,
-        "sl": 429.6,
-        "action_rvol_min": 0.9,
-        "engine_version": "2.5",
-        "symbol": "CPAY",
-        "price": 450.0199890136719,
-        "rvol": 1.68,
-        "rs_rating": 93.6,
-        "mcap": 29.59,
-        "scan_ts_utc": "2026-12-18T02:16:47+00:00",
-        "action_date": "2026-12-05",
-        "triggered_price": 465.63,
-        "daily_rvol": 1.08,
-        "failed_date": "2026-12-15"
+        "price": 108.75,
+        "rvol": 0.69,
+        "rs_rating": 92.4,
+        "mcap": 13.23,
+        "scan_ts_utc": "2026-12-19T02:06:12+00:00",
+        "failed_date": "2026-12-19"
     },
     {
         "state": "working",
@@ -577,14 +277,54 @@
         "action_rvol_min": 0.9,
         "engine_version": "2.5",
         "symbol": "CRL",
-        "price": 338.760009765625,
-        "rvol": 0.8,
-        "rs_rating": 97.1,
-        "mcap": 16.34,
-        "scan_ts_utc": "2026-12-18T02:16:47+00:00",
+        "price": 341.0899963378906,
+        "rvol": 0.75,
+        "rs_rating": 96.7,
+        "mcap": 16.56,
+        "scan_ts_utc": "2026-12-19T02:06:12+00:00",
         "action_date": "2026-10-06",
         "triggered_price": 310.77,
         "daily_rvol": 1.4
+    },
+    {
+        "state": "setup",
+        "strategy": "20EMA",
+        "score": 72,
+        "grade": "A",
+        "setups": {
+            "20EMA": 72
+        },
+        "setup_meta": {
+            "20EMA": {
+                "ema20": 136.7,
+                "ema_low_distance_pct": -0.14,
+                "close_location_pct": 96.1,
+                "ema20_slope_5d_pct": 0.87,
+                "score_components": {
+                    "volume_dry_up": 2.6,
+                    "rs_line_improvement": 10.0,
+                    "candle_recovery": 25.0,
+                    "ema_touch_precision": 20.0,
+                    "ema20_slope": 4.4,
+                    "trend_extension": 10.0,
+                    "total": 72
+                }
+            }
+        },
+        "msg": "[20EMA] 셋업 구조 형성",
+        "last_seen": "2026-12-19",
+        "signal_date": "2026-12-17",
+        "entry_trigger": 140.88,
+        "stop_loss": 131.93,
+        "sl": 131.93,
+        "action_rvol_min": 0.9,
+        "engine_version": "2.5",
+        "symbol": "DG",
+        "price": 140.44000244140625,
+        "rvol": 0.92,
+        "rs_rating": 70.2,
+        "mcap": 30.84,
+        "scan_ts_utc": "2026-12-19T02:06:12+00:00"
     },
     {
         "state": "failed",
@@ -621,11 +361,11 @@
         "action_rvol_min": 1.2,
         "engine_version": "2.5",
         "symbol": "DIS",
-        "price": 126.23999786376953,
-        "rvol": 1.56,
-        "rs_rating": 89.8,
-        "mcap": 215.84,
-        "scan_ts_utc": "2026-12-18T02:16:47+00:00",
+        "price": 126.37000274658203,
+        "rvol": 1.52,
+        "rs_rating": 87.8,
+        "mcap": 220.54,
+        "scan_ts_utc": "2026-12-19T02:06:12+00:00",
         "failed_date": "2026-12-17"
     },
     {
@@ -662,11 +402,11 @@
         "action_rvol_min": 0.9,
         "engine_version": "2.5",
         "symbol": "DLTR",
-        "price": 146.7100067138672,
-        "rvol": 0.95,
-        "rs_rating": 94.6,
-        "mcap": 27.42,
-        "scan_ts_utc": "2026-12-18T02:16:47+00:00",
+        "price": 147.5,
+        "rvol": 0.91,
+        "rs_rating": 92.2,
+        "mcap": 28.1,
+        "scan_ts_utc": "2026-12-19T02:06:12+00:00",
         "action_date": "2026-12-05",
         "triggered_price": 152.82,
         "daily_rvol": 0.95
@@ -674,42 +414,42 @@
     {
         "state": "setup",
         "strategy": "20EMA",
-        "score": 71,
-        "grade": "A",
+        "score": 68,
+        "grade": "B",
         "setups": {
-            "20EMA": 71
+            "20EMA": 68
         },
         "setup_meta": {
             "20EMA": {
-                "ema20": 355.13,
-                "ema_low_distance_pct": -1.14,
-                "close_location_pct": 84.4,
-                "ema20_slope_5d_pct": 1.49,
+                "ema20": 355.73,
+                "ema_low_distance_pct": -0.65,
+                "close_location_pct": 85.4,
+                "ema20_slope_5d_pct": 1.28,
                 "score_components": {
-                    "volume_dry_up": 5.0,
-                    "rs_line_improvement": 10.0,
+                    "volume_dry_up": 2.4,
+                    "rs_line_improvement": 7.3,
                     "candle_recovery": 25.0,
-                    "ema_touch_precision": 13.7,
-                    "ema20_slope": 7.5,
+                    "ema_touch_precision": 17.4,
+                    "ema20_slope": 6.4,
                     "trend_extension": 10.0,
-                    "total": 71
+                    "total": 68
                 }
             }
         },
         "msg": "[20EMA] 셋업 구조 형성",
-        "last_seen": "2026-12-18",
-        "signal_date": "2026-12-16",
-        "entry_trigger": 364.82,
-        "stop_loss": 342.76,
-        "sl": 342.76,
+        "last_seen": "2026-12-19",
+        "signal_date": "2026-12-17",
+        "entry_trigger": 363.54,
+        "stop_loss": 343.34,
+        "sl": 343.34,
         "action_rvol_min": 0.9,
         "engine_version": "2.5",
         "symbol": "DPZ",
-        "price": 362.05999755859375,
-        "rvol": 0.84,
-        "rs_rating": 77.4,
-        "mcap": 11.89,
-        "scan_ts_utc": "2026-12-18T02:16:47+00:00"
+        "price": 361.44000244140625,
+        "rvol": 0.92,
+        "rs_rating": 74.9,
+        "mcap": 12.11,
+        "scan_ts_utc": "2026-12-19T02:06:12+00:00"
     },
     {
         "state": "working",
@@ -745,11 +485,11 @@
         "action_rvol_min": 0.9,
         "engine_version": "2.5",
         "symbol": "ED",
-        "price": 113.52999877929688,
-        "rvol": 0.95,
-        "rs_rating": 75.7,
-        "mcap": 42.26,
-        "scan_ts_utc": "2026-12-18T02:16:47+00:00",
+        "price": 113.86000061035156,
+        "rvol": 1.02,
+        "rs_rating": 77.2,
+        "mcap": 42.67,
+        "scan_ts_utc": "2026-12-19T02:06:12+00:00",
         "action_date": "2026-11-17",
         "triggered_price": 121.88,
         "daily_rvol": 1.65
@@ -757,199 +497,84 @@
     {
         "state": "setup",
         "strategy": "MTF",
-        "score": 67,
-        "grade": "B",
-        "setups": {
-            "20EMA": 43,
-            "MTF": 67
-        },
-        "setup_meta": {
-            "20EMA": {
-                "ema20": 104.71,
-                "ema_low_distance_pct": 0.57,
-                "close_location_pct": 6.6,
-                "ema20_slope_5d_pct": 0.73,
-                "score_components": {
-                    "volume_dry_up": 1.8,
-                    "rs_line_improvement": 10.0,
-                    "candle_recovery": 0.0,
-                    "ema_touch_precision": 18.0,
-                    "ema20_slope": 3.7,
-                    "trend_extension": 10.0,
-                    "total": 43
-                }
-            },
-            "MTF": {
-                "max_runup_40d_pct": 23.7,
-                "flag_range_10d_pct": 5.16,
-                "drawdown_from_40d_high_pct": 3.16,
-                "mtf_rs_threshold": 80,
-                "score_components": {
-                    "volume_dry_up": 4.2,
-                    "rs_line_improvement": 10.0,
-                    "flag_tightness": 24.7,
-                    "high_proximity": 14.8,
-                    "runup_strength": 3.9,
-                    "price_ema_extension": 3.0,
-                    "ema_trend_spread": 6.1,
-                    "total": 67
-                }
-            }
-        },
-        "msg": "[MTF] 셋업 구조 형성",
-        "last_seen": "2026-12-16",
-        "signal_date": "2026-12-14",
-        "entry_trigger": 109.48,
-        "stop_loss": 102.8,
-        "sl": 102.8,
-        "action_rvol_min": 1.2,
-        "engine_version": "2.5",
-        "symbol": "EW",
-        "price": 106.69000244140625,
-        "rvol": 1.12,
-        "rs_rating": 92.8,
-        "mcap": 61.12,
-        "scan_ts_utc": "2026-12-18T02:16:47+00:00"
-    },
-    {
-        "state": "failed",
-        "strategy": "MTF",
         "score": 68,
         "grade": "B",
         "setups": {
-            "20EMA": 65,
             "MTF": 68
         },
         "setup_meta": {
-            "20EMA": {
-                "ema20": 158.32,
-                "ema_low_distance_pct": -0.17,
-                "close_location_pct": 57.8,
-                "ema20_slope_5d_pct": 1.02,
-                "score_components": {
-                    "volume_dry_up": 9.1,
-                    "rs_line_improvement": 6.7,
-                    "candle_recovery": 13.9,
-                    "ema_touch_precision": 20.0,
-                    "ema20_slope": 5.1,
-                    "trend_extension": 10.0,
-                    "total": 65
-                }
-            },
             "MTF": {
-                "max_runup_40d_pct": 20.7,
-                "flag_range_10d_pct": 4.58,
-                "drawdown_from_40d_high_pct": 2.43,
+                "max_runup_40d_pct": 55.3,
+                "flag_range_10d_pct": 11.2,
+                "drawdown_from_40d_high_pct": 3.7,
                 "mtf_rs_threshold": 80,
                 "score_components": {
-                    "volume_dry_up": 10.5,
-                    "rs_line_improvement": 6.7,
-                    "flag_tightness": 25.0,
-                    "high_proximity": 15.0,
-                    "runup_strength": 1.8,
-                    "price_ema_extension": 3.6,
-                    "ema_trend_spread": 5.2,
+                    "volume_dry_up": 5.7,
+                    "rs_line_improvement": 10.0,
+                    "flag_tightness": 13.1,
+                    "high_proximity": 14.1,
+                    "runup_strength": 15.0,
+                    "price_ema_extension": 5.8,
+                    "ema_trend_spread": 3.8,
                     "total": 68
                 }
             }
         },
-        "msg": "셋업 구조 손절가 이탈",
-        "last_seen": "2026-12-10",
-        "signal_date": "2026-12-09",
-        "entry_trigger": 164.56,
-        "stop_loss": 155.46,
-        "sl": 155.46,
+        "msg": "[MTF] 셋업 구조 형성",
+        "last_seen": "2026-12-19",
+        "signal_date": "2026-12-17",
+        "entry_trigger": 187.3,
+        "stop_loss": 164.67,
+        "sl": 164.67,
         "action_rvol_min": 1.2,
         "engine_version": "2.5",
-        "symbol": "EXR",
-        "price": 155.11000061035156,
-        "rvol": 1.04,
-        "rs_rating": 86.9,
-        "mcap": 32.4,
-        "scan_ts_utc": "2026-12-18T02:16:47+00:00",
-        "failed_date": "2026-12-15"
-    },
-    {
-        "state": "failed",
-        "strategy": "20EMA",
-        "score": 60,
-        "grade": "B",
-        "setups": {
-            "20EMA": 60
-        },
-        "setup_meta": {
-            "20EMA": {
-                "ema20": 53.21,
-                "ema_low_distance_pct": -1.09,
-                "close_location_pct": 82.7,
-                "ema20_slope_5d_pct": 0.27,
-                "score_components": {
-                    "volume_dry_up": 8.3,
-                    "rs_line_improvement": 1.4,
-                    "candle_recovery": 25.0,
-                    "ema_touch_precision": 14.2,
-                    "ema20_slope": 1.3,
-                    "trend_extension": 10.0,
-                    "total": 60
-                }
-            }
-        },
-        "msg": "셋업 구조 손절가 이탈",
-        "last_seen": "2026-12-10",
-        "signal_date": "2026-12-09",
-        "entry_trigger": 53.72,
-        "stop_loss": 51.36,
-        "sl": 51.36,
-        "action_rvol_min": 0.9,
-        "engine_version": "2.5",
-        "symbol": "FAST",
-        "price": 51.2400016784668,
-        "rvol": 0.84,
-        "rs_rating": 77.2,
-        "mcap": 59.48,
-        "scan_ts_utc": "2026-12-18T02:16:47+00:00",
-        "failed_date": "2026-12-15"
+        "symbol": "FTNT",
+        "price": 179.47999572753906,
+        "rvol": 0.88,
+        "rs_rating": 98.2,
+        "mcap": 139.46,
+        "scan_ts_utc": "2026-12-19T02:06:12+00:00"
     },
     {
         "state": "setup",
         "strategy": "MTF",
-        "score": 60,
+        "score": 68,
         "grade": "B",
         "setups": {
-            "MTF": 60
+            "MTF": 68
         },
         "setup_meta": {
             "MTF": {
                 "max_runup_40d_pct": 36.2,
-                "flag_range_10d_pct": 15.01,
-                "drawdown_from_40d_high_pct": 8.21,
+                "flag_range_10d_pct": 12.57,
+                "drawdown_from_40d_high_pct": 4.38,
                 "mtf_rs_threshold": 80,
                 "score_components": {
-                    "volume_dry_up": 12.4,
+                    "volume_dry_up": 10.1,
                     "rs_line_improvement": 10.0,
-                    "flag_tightness": 5.8,
-                    "high_proximity": 8.5,
+                    "flag_tightness": 10.5,
+                    "high_proximity": 13.3,
                     "runup_strength": 12.4,
                     "price_ema_extension": 8.0,
-                    "ema_trend_spread": 3.0,
-                    "total": 60
+                    "ema_trend_spread": 3.7,
+                    "total": 68
                 }
             }
         },
         "msg": "[MTF] 셋업 구조 형성",
-        "last_seen": "2026-12-18",
-        "signal_date": "2026-12-16",
+        "last_seen": "2026-12-19",
+        "signal_date": "2026-12-17",
         "entry_trigger": 239.18,
-        "stop_loss": 204.13,
-        "sl": 204.13,
+        "stop_loss": 205.72,
+        "sl": 205.72,
         "action_rvol_min": 1.2,
         "engine_version": "2.5",
         "symbol": "GNRC",
-        "price": 218.4499969482422,
-        "rvol": 0.63,
-        "rs_rating": 88.6,
-        "mcap": 13.42,
-        "scan_ts_utc": "2026-12-18T02:16:47+00:00"
+        "price": 227.57000732421875,
+        "rvol": 0.72,
+        "rs_rating": 94.0,
+        "mcap": 13.72,
+        "scan_ts_utc": "2026-12-19T02:06:12+00:00"
     },
     {
         "state": "working",
@@ -985,11 +610,11 @@
         "action_rvol_min": 0.9,
         "engine_version": "2.5",
         "symbol": "GWW",
-        "price": 1393.5400390625,
-        "rvol": 0.85,
-        "rs_rating": 89.0,
-        "mcap": 65.6,
-        "scan_ts_utc": "2026-12-18T02:16:47+00:00",
+        "price": 1401.25,
+        "rvol": 0.87,
+        "rs_rating": 88.4,
+        "mcap": 66.82,
+        "scan_ts_utc": "2026-12-19T02:06:12+00:00",
         "action_date": "2026-11-03",
         "triggered_price": 1377.66,
         "daily_rvol": 1.07
@@ -1028,129 +653,54 @@
         "action_rvol_min": 0.9,
         "engine_version": "2.5",
         "symbol": "HST",
-        "price": 23.670000076293945,
-        "rvol": 1.1,
-        "rs_rating": 88.4,
-        "mcap": 16.45,
-        "scan_ts_utc": "2026-12-18T02:16:47+00:00",
+        "price": 24.010000228881836,
+        "rvol": 1.08,
+        "rs_rating": 88.0,
+        "mcap": 16.46,
+        "scan_ts_utc": "2026-12-19T02:06:12+00:00",
         "action_date": "2026-10-16",
         "triggered_price": 23.85,
         "daily_rvol": 1.09
     },
     {
-        "state": "failed",
-        "strategy": "MTF",
-        "score": 83,
-        "grade": "A",
-        "setups": {
-            "20EMA": 49,
-            "MTF": 83
-        },
-        "setup_meta": {
-            "20EMA": {
-                "ema20": 700.59,
-                "ema_low_distance_pct": 1.17,
-                "close_location_pct": 18.2,
-                "ema20_slope_5d_pct": 1.36,
-                "score_components": {
-                    "volume_dry_up": 9.9,
-                    "rs_line_improvement": 10.0,
-                    "candle_recovery": 0.0,
-                    "ema_touch_precision": 13.6,
-                    "ema20_slope": 6.8,
-                    "trend_extension": 8.7,
-                    "total": 49
-                }
-            },
-            "MTF": {
-                "max_runup_40d_pct": 31.0,
-                "flag_range_10d_pct": 4.65,
-                "drawdown_from_40d_high_pct": 3.21,
-                "mtf_rs_threshold": 80,
-                "score_components": {
-                    "volume_dry_up": 11.3,
-                    "rs_line_improvement": 10.0,
-                    "flag_tightness": 25.0,
-                    "high_proximity": 14.7,
-                    "runup_strength": 8.9,
-                    "price_ema_extension": 5.7,
-                    "ema_trend_spread": 7.0,
-                    "total": 83
-                }
-            }
-        },
-        "msg": "셋업 구조 손절가 이탈",
-        "last_seen": "2026-12-12",
-        "signal_date": "2026-12-11",
-        "entry_trigger": 737.8,
-        "stop_loss": 696.52,
-        "sl": 696.52,
-        "action_rvol_min": 1.2,
-        "engine_version": "2.5",
-        "symbol": "IDXX",
-        "price": 699.0700073242188,
-        "rvol": 0.8,
-        "rs_rating": 94.2,
-        "mcap": 55.69,
-        "scan_ts_utc": "2026-12-18T02:16:47+00:00",
-        "failed_date": "2026-12-15"
-    },
-    {
         "state": "setup",
-        "strategy": "MTF",
-        "score": 67,
+        "strategy": "20EMA",
+        "score": 65,
         "grade": "B",
         "setups": {
-            "20EMA": 63,
-            "MTF": 67
+            "20EMA": 65
         },
         "setup_meta": {
             "20EMA": {
-                "ema20": 374.62,
-                "ema_low_distance_pct": -1.23,
-                "close_location_pct": 83.1,
-                "ema20_slope_5d_pct": 0.42,
+                "ema20": 375.31,
+                "ema_low_distance_pct": 0.57,
+                "close_location_pct": 76.0,
+                "ema20_slope_5d_pct": 0.47,
                 "score_components": {
-                    "volume_dry_up": 3.3,
-                    "rs_line_improvement": 10.0,
-                    "candle_recovery": 25.0,
-                    "ema_touch_precision": 13.1,
-                    "ema20_slope": 2.1,
+                    "volume_dry_up": 3.2,
+                    "rs_line_improvement": 8.0,
+                    "candle_recovery": 23.0,
+                    "ema_touch_precision": 18.0,
+                    "ema20_slope": 2.4,
                     "trend_extension": 10.0,
-                    "total": 63
-                }
-            },
-            "MTF": {
-                "max_runup_40d_pct": 19.6,
-                "flag_range_10d_pct": 4.84,
-                "drawdown_from_40d_high_pct": 2.34,
-                "mtf_rs_threshold": 80,
-                "score_components": {
-                    "volume_dry_up": 5.5,
-                    "rs_line_improvement": 10.0,
-                    "flag_tightness": 25.0,
-                    "high_proximity": 15.0,
-                    "runup_strength": 1.1,
-                    "price_ema_extension": 5.4,
-                    "ema_trend_spread": 4.6,
-                    "total": 67
+                    "total": 65
                 }
             }
         },
-        "msg": "[MTF] 셋업 구조 형성",
-        "last_seen": "2026-12-18",
-        "signal_date": "2026-12-16",
-        "entry_trigger": 390.75,
-        "stop_loss": 368.15,
-        "sl": 368.15,
-        "action_rvol_min": 1.2,
+        "msg": "[20EMA] 셋업 구조 형성",
+        "last_seen": "2026-12-19",
+        "signal_date": "2026-12-17",
+        "entry_trigger": 384.06,
+        "stop_loss": 362.23,
+        "sl": 362.23,
+        "action_rvol_min": 0.9,
         "engine_version": "2.5",
         "symbol": "LH",
-        "price": 379.70001220703125,
-        "rvol": 0.89,
-        "rs_rating": 95.9,
-        "mcap": 31.01,
-        "scan_ts_utc": "2026-12-18T02:16:47+00:00"
+        "price": 381.8900146484375,
+        "rvol": 0.9,
+        "rs_rating": 94.9,
+        "mcap": 30.89,
+        "scan_ts_utc": "2026-12-19T02:06:12+00:00"
     },
     {
         "state": "working",
@@ -1186,11 +736,11 @@
         "action_rvol_min": 0.9,
         "engine_version": "2.5",
         "symbol": "MO",
-        "price": 74.72000122070312,
-        "rvol": 1.22,
-        "rs_rating": 87.6,
-        "mcap": 126.02,
-        "scan_ts_utc": "2026-12-18T02:16:47+00:00",
+        "price": 75.76000213623047,
+        "rvol": 1.14,
+        "rs_rating": 91.3,
+        "mcap": 127.07,
+        "scan_ts_utc": "2026-12-19T02:06:12+00:00",
         "action_date": "2026-10-30",
         "triggered_price": 76.75,
         "daily_rvol": 1.59
@@ -1246,110 +796,11 @@
         "action_rvol_min": 0.9,
         "engine_version": "2.5",
         "symbol": "MPWR",
-        "price": 1382.6600341796875,
-        "rvol": 0.84,
-        "rs_rating": 93.8,
-        "mcap": 75.1,
-        "scan_ts_utc": "2026-12-18T02:16:47+00:00"
-    },
-    {
-        "state": "failed",
-        "strategy": "20EMA",
-        "score": 66,
-        "grade": "B",
-        "setups": {
-            "20EMA": 66
-        },
-        "setup_meta": {
-            "20EMA": {
-                "ema20": 237.36,
-                "ema_low_distance_pct": -0.78,
-                "close_location_pct": 19.0,
-                "ema20_slope_5d_pct": 3.79,
-                "score_components": {
-                    "volume_dry_up": 18.8,
-                    "rs_line_improvement": 6.1,
-                    "candle_recovery": 0.0,
-                    "ema_touch_precision": 16.4,
-                    "ema20_slope": 15.0,
-                    "trend_extension": 10.0,
-                    "total": 66
-                }
-            }
-        },
-        "msg": "셋업 구조 손절가 이탈",
-        "last_seen": "2026-12-11",
-        "signal_date": "2026-12-10",
-        "entry_trigger": 252.8,
-        "stop_loss": 229.08,
-        "sl": 229.08,
-        "action_rvol_min": 0.9,
-        "engine_version": "2.5",
-        "symbol": "MRNA",
-        "price": 220.8300018310547,
-        "rvol": 0.46,
-        "rs_rating": 99.0,
-        "mcap": 97.94,
-        "scan_ts_utc": "2026-12-18T02:16:47+00:00",
-        "failed_date": "2026-12-15"
-    },
-    {
-        "state": "failed",
-        "strategy": "MTF",
-        "score": 63,
-        "grade": "B",
-        "setups": {
-            "20EMA": 56,
-            "MTF": 63
-        },
-        "setup_meta": {
-            "20EMA": {
-                "ema20": 646.23,
-                "ema_low_distance_pct": 0.1,
-                "close_location_pct": 2.0,
-                "ema20_slope_5d_pct": 1.25,
-                "score_components": {
-                    "volume_dry_up": 9.7,
-                    "rs_line_improvement": 10.0,
-                    "candle_recovery": 0.0,
-                    "ema_touch_precision": 20.0,
-                    "ema20_slope": 6.3,
-                    "trend_extension": 10.0,
-                    "total": 56
-                }
-            },
-            "MTF": {
-                "max_runup_40d_pct": 19.7,
-                "flag_range_10d_pct": 6.22,
-                "drawdown_from_40d_high_pct": 4.67,
-                "mtf_rs_threshold": 80,
-                "score_components": {
-                    "volume_dry_up": 11.1,
-                    "rs_line_improvement": 10.0,
-                    "flag_tightness": 22.7,
-                    "high_proximity": 12.9,
-                    "runup_strength": 1.1,
-                    "price_ema_extension": 0.6,
-                    "ema_trend_spread": 4.2,
-                    "total": 63
-                }
-            }
-        },
-        "msg": "셋업 구조 손절가 이탈",
-        "last_seen": "2026-12-11",
-        "signal_date": "2026-12-10",
-        "entry_trigger": 674.82,
-        "stop_loss": 626.85,
-        "sl": 626.85,
-        "action_rvol_min": 1.2,
-        "engine_version": "2.5",
-        "symbol": "MSCI",
-        "price": 632.3499755859375,
-        "rvol": 0.8,
-        "rs_rating": 79.0,
-        "mcap": 45.08,
-        "scan_ts_utc": "2026-12-18T02:16:47+00:00",
-        "failed_date": "2026-12-15"
+        "price": 1539.969970703125,
+        "rvol": 1.0,
+        "rs_rating": 96.3,
+        "mcap": 74.99,
+        "scan_ts_utc": "2026-12-19T02:06:12+00:00"
     },
     {
         "state": "working",
@@ -1386,11 +837,11 @@
         "action_rvol_min": 1.2,
         "engine_version": "2.5",
         "symbol": "MSI",
-        "price": 542.239990234375,
-        "rvol": 0.89,
-        "rs_rating": 95.3,
-        "mcap": 91.42,
-        "scan_ts_utc": "2026-12-18T02:16:47+00:00",
+        "price": 552.969970703125,
+        "rvol": 0.91,
+        "rs_rating": 95.1,
+        "mcap": 92.32,
+        "scan_ts_utc": "2026-12-19T02:06:12+00:00",
         "action_date": "2026-12-01",
         "triggered_price": 546.75,
         "daily_rvol": 2.19
@@ -1429,11 +880,11 @@
         "action_rvol_min": 0.9,
         "engine_version": "2.5",
         "symbol": "OKTA",
-        "price": 209.5399932861328,
-        "rvol": 0.56,
+        "price": 212.77000427246094,
+        "rvol": 0.61,
         "rs_rating": 98.4,
-        "mcap": 37.23,
-        "scan_ts_utc": "2026-12-18T02:16:47+00:00",
+        "mcap": 39.17,
+        "scan_ts_utc": "2026-12-19T02:06:12+00:00",
         "action_date": "2026-12-01",
         "triggered_price": 216.2,
         "daily_rvol": 1.44
@@ -1472,11 +923,11 @@
         "action_rvol_min": 0.9,
         "engine_version": "2.5",
         "symbol": "PANW",
-        "price": 455.2699890136719,
-        "rvol": 0.88,
+        "price": 465.989990234375,
+        "rvol": 0.87,
         "rs_rating": 98.6,
-        "mcap": 382.58,
-        "scan_ts_utc": "2026-12-18T02:16:47+00:00",
+        "mcap": 400.2,
+        "scan_ts_utc": "2026-12-19T02:06:12+00:00",
         "action_date": "2026-12-17",
         "triggered_price": 455.27,
         "daily_rvol": 1.01
@@ -1516,202 +967,70 @@
         "action_rvol_min": 1.2,
         "engine_version": "2.5",
         "symbol": "PG",
-        "price": 172.77999877929688,
-        "rvol": 1.06,
-        "rs_rating": 91.9,
-        "mcap": 398.43,
-        "scan_ts_utc": "2026-12-18T02:16:47+00:00",
+        "price": 171.89999389648438,
+        "rvol": 1.08,
+        "rs_rating": 90.9,
+        "mcap": 403.94,
+        "scan_ts_utc": "2026-12-19T02:06:12+00:00",
         "action_date": "2026-11-17",
         "triggered_price": 173.02,
         "daily_rvol": 1.52
     },
     {
-        "state": "failed",
-        "strategy": "20EMA",
-        "score": 76,
-        "grade": "A",
-        "setups": {
-            "20EMA": 76,
-            "MTF": 66
-        },
-        "setup_meta": {
-            "20EMA": {
-                "ema20": 332.54,
-                "ema_low_distance_pct": -0.14,
-                "close_location_pct": 82.6,
-                "ema20_slope_5d_pct": 0.86,
-                "score_components": {
-                    "volume_dry_up": 10.5,
-                    "rs_line_improvement": 5.8,
-                    "candle_recovery": 25.0,
-                    "ema_touch_precision": 20.0,
-                    "ema20_slope": 4.3,
-                    "trend_extension": 10.0,
-                    "total": 76
-                }
-            },
-            "MTF": {
-                "max_runup_40d_pct": 18.7,
-                "flag_range_10d_pct": 4.42,
-                "drawdown_from_40d_high_pct": 2.88,
-                "mtf_rs_threshold": 80,
-                "score_components": {
-                    "volume_dry_up": 11.8,
-                    "rs_line_improvement": 5.8,
-                    "flag_tightness": 25.0,
-                    "high_proximity": 15.0,
-                    "runup_strength": 0.5,
-                    "price_ema_extension": 4.1,
-                    "ema_trend_spread": 4.3,
-                    "total": 66
-                }
-            }
-        },
-        "msg": "셋업 구조 손절가 이탈",
-        "last_seen": "2026-12-10",
-        "signal_date": "2026-12-09",
-        "entry_trigger": 337.41,
-        "stop_loss": 320.95,
-        "sl": 320.95,
-        "action_rvol_min": 0.9,
-        "engine_version": "2.5",
-        "symbol": "PSA",
-        "price": 323.0400085449219,
-        "rvol": 0.84,
-        "rs_rating": 83.6,
-        "mcap": 60.41,
-        "scan_ts_utc": "2026-12-18T02:16:47+00:00",
-        "failed_date": "2026-12-15"
-    },
-    {
         "state": "setup",
         "strategy": "VCP",
-        "score": 84,
+        "score": 81,
         "grade": "A",
         "setups": {
-            "20EMA": 48,
-            "VCP": 84
+            "20EMA": 60,
+            "VCP": 81
         },
         "setup_meta": {
             "20EMA": {
-                "ema20": 195.94,
-                "ema_low_distance_pct": 0.16,
-                "close_location_pct": 34.3,
-                "ema20_slope_5d_pct": 0.13,
+                "ema20": 196.01,
+                "ema_low_distance_pct": 0.2,
+                "close_location_pct": 70.7,
+                "ema20_slope_5d_pct": 0.15,
                 "score_components": {
-                    "volume_dry_up": 12.4,
-                    "rs_line_improvement": 9.5,
-                    "candle_recovery": 2.1,
+                    "volume_dry_up": 12.0,
+                    "rs_line_improvement": 3.3,
+                    "candle_recovery": 20.4,
                     "ema_touch_precision": 20.0,
                     "ema20_slope": 0.7,
-                    "trend_extension": 3.1,
-                    "total": 48
+                    "trend_extension": 3.4,
+                    "total": 60
                 }
             },
             "VCP": {
-                "range_5d_pct": 0.42,
+                "range_5d_pct": 0.38,
                 "pivot": 197.15,
-                "pivot_distance_pct": 0.33,
-                "compression_ratio": 0.595,
+                "pivot_distance_pct": 0.23,
+                "compression_ratio": 0.52,
                 "score_components": {
-                    "volume_dry_up": 9.1,
-                    "rs_line_improvement": 9.5,
+                    "volume_dry_up": 8.5,
+                    "rs_line_improvement": 3.3,
                     "range_tightness": 25.0,
                     "pivot_proximity": 20.0,
-                    "volatility_compression": 10.9,
+                    "volatility_compression": 14.1,
                     "trend_alignment": 10.0,
-                    "total": 84
+                    "total": 81
                 }
             }
         },
         "msg": "[VCP] 셋업 구조 형성",
-        "last_seen": "2026-12-18",
-        "signal_date": "2026-12-16",
+        "last_seen": "2026-12-19",
+        "signal_date": "2026-12-17",
         "entry_trigger": 198.14,
-        "stop_loss": 195.14,
-        "sl": 195.14,
+        "stop_loss": 195.22,
+        "sl": 195.22,
         "action_rvol_min": 1.2,
         "engine_version": "2.5",
         "symbol": "PTC",
-        "price": 196.49000549316406,
-        "rvol": 0.6,
-        "rs_rating": 96.7,
-        "mcap": 21.44,
-        "scan_ts_utc": "2026-12-18T02:16:47+00:00"
-    },
-    {
-        "state": "failed",
-        "strategy": "MTF",
-        "score": 65,
-        "grade": "B",
-        "setups": {
-            "20EMA": 51,
-            "VCP": 60,
-            "MTF": 65
-        },
-        "setup_meta": {
-            "20EMA": {
-                "ema20": 322.31,
-                "ema_low_distance_pct": 1.14,
-                "close_location_pct": 5.9,
-                "ema20_slope_5d_pct": 1.47,
-                "score_components": {
-                    "volume_dry_up": 10.8,
-                    "rs_line_improvement": 8.7,
-                    "candle_recovery": 0.0,
-                    "ema_touch_precision": 13.8,
-                    "ema20_slope": 7.4,
-                    "trend_extension": 10.0,
-                    "total": 51
-                }
-            },
-            "VCP": {
-                "range_5d_pct": 5.06,
-                "pivot": 341.78,
-                "pivot_distance_pct": 4.48,
-                "compression_ratio": 0.589,
-                "score_components": {
-                    "volume_dry_up": 6.7,
-                    "rs_line_improvement": 8.7,
-                    "range_tightness": 12.2,
-                    "pivot_proximity": 13.0,
-                    "volatility_compression": 11.2,
-                    "trend_alignment": 8.7,
-                    "total": 60
-                }
-            },
-            "MTF": {
-                "max_runup_40d_pct": 22.9,
-                "flag_range_10d_pct": 8.43,
-                "drawdown_from_40d_high_pct": 4.63,
-                "mtf_rs_threshold": 80,
-                "score_components": {
-                    "volume_dry_up": 12.0,
-                    "rs_line_improvement": 8.7,
-                    "flag_tightness": 18.4,
-                    "high_proximity": 13.0,
-                    "runup_strength": 3.4,
-                    "price_ema_extension": 5.2,
-                    "ema_trend_spread": 4.6,
-                    "total": 65
-                }
-            }
-        },
-        "msg": "셋업 구조 손절가 이탈",
-        "last_seen": "2026-12-11",
-        "signal_date": "2026-12-10",
-        "entry_trigger": 338.98,
-        "stop_loss": 312.64,
-        "sl": 312.64,
-        "action_rvol_min": 1.2,
-        "engine_version": "2.5",
-        "symbol": "RCL",
-        "price": 306.1700134277344,
-        "rvol": 0.98,
-        "rs_rating": 89.6,
-        "mcap": 82.13,
-        "scan_ts_utc": "2026-12-18T02:16:47+00:00",
-        "failed_date": "2026-12-15"
+        "price": 196.69000244140625,
+        "rvol": 0.61,
+        "rs_rating": 96.9,
+        "mcap": 21.36,
+        "scan_ts_utc": "2026-12-19T02:06:12+00:00"
     },
     {
         "state": "working",
@@ -1764,11 +1083,11 @@
         "action_rvol_min": 0.9,
         "engine_version": "2.5",
         "symbol": "REGN",
-        "price": 1022.52001953125,
-        "rvol": 0.84,
-        "rs_rating": 96.5,
-        "mcap": 105.9,
-        "scan_ts_utc": "2026-12-18T02:16:47+00:00",
+        "price": 1023.719970703125,
+        "rvol": 0.88,
+        "rs_rating": 95.5,
+        "mcap": 106.54,
+        "scan_ts_utc": "2026-12-19T02:06:12+00:00",
         "action_date": "2026-11-25",
         "triggered_price": 987.09,
         "daily_rvol": 1.31
@@ -1807,69 +1126,69 @@
         "action_rvol_min": 1.2,
         "engine_version": "2.5",
         "symbol": "RSG",
-        "price": 241.5800018310547,
-        "rvol": 0.94,
-        "rs_rating": 76.5,
-        "mcap": 73.38,
-        "scan_ts_utc": "2026-12-18T02:16:47+00:00",
+        "price": 240.8699951171875,
+        "rvol": 1.18,
+        "rs_rating": 78.5,
+        "mcap": 73.95,
+        "scan_ts_utc": "2026-12-19T02:06:12+00:00",
         "failed_date": "2026-12-17"
     },
     {
         "state": "setup",
         "strategy": "20EMA",
-        "score": 64,
-        "grade": "B",
+        "score": 74,
+        "grade": "A",
         "setups": {
-            "20EMA": 64,
-            "MTF": 58
+            "20EMA": 74,
+            "MTF": 67
         },
         "setup_meta": {
             "20EMA": {
-                "ema20": 240.27,
-                "ema_low_distance_pct": -1.25,
-                "close_location_pct": 73.8,
+                "ema20": 241.05,
+                "ema_low_distance_pct": 0.38,
+                "close_location_pct": 86.0,
                 "ema20_slope_5d_pct": 0.62,
                 "score_components": {
-                    "volume_dry_up": 6.4,
+                    "volume_dry_up": 8.4,
                     "rs_line_improvement": 10.0,
-                    "candle_recovery": 21.9,
-                    "ema_touch_precision": 13.0,
+                    "candle_recovery": 25.0,
+                    "ema_touch_precision": 19.4,
                     "ema20_slope": 3.1,
-                    "trend_extension": 9.6,
-                    "total": 64
+                    "trend_extension": 8.2,
+                    "total": 74
                 }
             },
             "MTF": {
                 "max_runup_40d_pct": 34.6,
                 "flag_range_10d_pct": 12.08,
-                "drawdown_from_40d_high_pct": 9.91,
+                "drawdown_from_40d_high_pct": 7.76,
                 "mtf_rs_threshold": 80,
                 "score_components": {
-                    "volume_dry_up": 8.2,
+                    "volume_dry_up": 10.0,
                     "rs_line_improvement": 10.0,
                     "flag_tightness": 11.4,
-                    "high_proximity": 6.4,
+                    "high_proximity": 9.1,
                     "runup_strength": 11.3,
-                    "price_ema_extension": 4.0,
+                    "price_ema_extension": 8.0,
                     "ema_trend_spread": 7.0,
-                    "total": 58
+                    "total": 67
                 }
             }
         },
         "msg": "[20EMA] 셋업 구조 형성",
-        "last_seen": "2026-12-18",
-        "signal_date": "2026-12-16",
-        "entry_trigger": 245.05,
-        "stop_loss": 231.9,
-        "sl": 231.9,
+        "last_seen": "2026-12-19",
+        "signal_date": "2026-12-17",
+        "entry_trigger": 249.99,
+        "stop_loss": 232.65,
+        "sl": 232.65,
         "action_rvol_min": 0.9,
         "engine_version": "2.5",
         "symbol": "SN",
-        "price": 242.64999389648438,
-        "rvol": 0.79,
+        "price": 248.44000244140625,
+        "rvol": 0.73,
         "rs_rating": 98.8,
-        "mcap": 35.01,
-        "scan_ts_utc": "2026-12-18T02:16:47+00:00"
+        "mcap": 35.65,
+        "scan_ts_utc": "2026-12-19T02:06:12+00:00"
     },
     {
         "state": "failed",
@@ -1922,56 +1241,15 @@
         "action_rvol_min": 0.9,
         "engine_version": "2.5",
         "symbol": "SPG",
-        "price": 218.7899932861328,
-        "rvol": 1.15,
-        "rs_rating": 78.6,
-        "mcap": 71.57,
-        "scan_ts_utc": "2026-12-18T02:16:47+00:00",
+        "price": 221.94000244140625,
+        "rvol": 1.16,
+        "rs_rating": 79.7,
+        "mcap": 71.48,
+        "scan_ts_utc": "2026-12-19T02:06:12+00:00",
         "action_date": "2026-11-26",
         "triggered_price": 233.98,
         "daily_rvol": 0.99,
         "failed_date": "2026-12-17"
-    },
-    {
-        "state": "failed",
-        "strategy": "20EMA",
-        "score": 60,
-        "grade": "B",
-        "setups": {
-            "20EMA": 60
-        },
-        "setup_meta": {
-            "20EMA": {
-                "ema20": 255.32,
-                "ema_low_distance_pct": -0.27,
-                "close_location_pct": 54.5,
-                "ema20_slope_5d_pct": 0.83,
-                "score_components": {
-                    "volume_dry_up": 7.1,
-                    "rs_line_improvement": 6.2,
-                    "candle_recovery": 12.3,
-                    "ema_touch_precision": 20.0,
-                    "ema20_slope": 4.1,
-                    "trend_extension": 10.0,
-                    "total": 60
-                }
-            }
-        },
-        "msg": "셋업 구조 손절가 이탈",
-        "last_seen": "2026-12-10",
-        "signal_date": "2026-12-09",
-        "entry_trigger": 259.58,
-        "stop_loss": 246.42,
-        "sl": 246.42,
-        "action_rvol_min": 0.9,
-        "engine_version": "2.5",
-        "symbol": "STE",
-        "price": 249.8699951171875,
-        "rvol": 0.97,
-        "rs_rating": 80.7,
-        "mcap": 24.0,
-        "scan_ts_utc": "2026-12-18T02:16:47+00:00",
-        "failed_date": "2026-12-15"
     },
     {
         "state": "working",
@@ -2007,14 +1285,54 @@
         "action_rvol_min": 0.9,
         "engine_version": "2.5",
         "symbol": "SWK",
-        "price": 96.63999938964844,
-        "rvol": 1.35,
+        "price": 97.66999816894531,
+        "rvol": 1.21,
         "rs_rating": 82.8,
-        "mcap": 14.52,
-        "scan_ts_utc": "2026-12-18T02:16:47+00:00",
+        "mcap": 14.79,
+        "scan_ts_utc": "2026-12-19T02:06:12+00:00",
         "action_date": "2026-10-27",
         "triggered_price": 99.37,
         "daily_rvol": 0.9
+    },
+    {
+        "state": "setup",
+        "strategy": "20EMA",
+        "score": 67,
+        "grade": "B",
+        "setups": {
+            "20EMA": 67
+        },
+        "setup_meta": {
+            "20EMA": {
+                "ema20": 649.06,
+                "ema_low_distance_pct": -0.26,
+                "close_location_pct": 99.8,
+                "ema20_slope_5d_pct": 0.05,
+                "score_components": {
+                    "volume_dry_up": 1.9,
+                    "rs_line_improvement": 10.0,
+                    "candle_recovery": 25.0,
+                    "ema_touch_precision": 20.0,
+                    "ema20_slope": 0.3,
+                    "trend_extension": 10.0,
+                    "total": 67
+                }
+            }
+        },
+        "msg": "[20EMA] 셋업 구조 형성",
+        "last_seen": "2026-12-19",
+        "signal_date": "2026-12-17",
+        "entry_trigger": 659.85,
+        "stop_loss": 626.44,
+        "sl": 626.44,
+        "action_rvol_min": 0.9,
+        "engine_version": "2.5",
+        "symbol": "TDY",
+        "price": 658.510009765625,
+        "rvol": 0.94,
+        "rs_rating": 77.6,
+        "mcap": 30.66,
+        "scan_ts_utc": "2026-12-19T02:06:12+00:00"
     },
     {
         "state": "setup",
@@ -2050,11 +1368,11 @@
         "action_rvol_min": 0.9,
         "engine_version": "2.5",
         "symbol": "TSN",
-        "price": 63.33000183105469,
-        "rvol": 0.94,
-        "rs_rating": 88.0,
-        "mcap": 21.47,
-        "scan_ts_utc": "2026-12-18T02:16:47+00:00"
+        "price": 62.31999969482422,
+        "rvol": 0.97,
+        "rs_rating": 88.2,
+        "mcap": 21.57,
+        "scan_ts_utc": "2026-12-19T02:06:12+00:00"
     },
     {
         "state": "setup",
@@ -2090,11 +1408,11 @@
         "action_rvol_min": 0.9,
         "engine_version": "2.5",
         "symbol": "VRSN",
-        "price": 327.7300109863281,
+        "price": 323.92999267578125,
         "rvol": 0.66,
-        "rs_rating": 87.8,
-        "mcap": 29.06,
-        "scan_ts_utc": "2026-12-18T02:16:47+00:00"
+        "rs_rating": 80.1,
+        "mcap": 29.66,
+        "scan_ts_utc": "2026-12-19T02:06:12+00:00"
     },
     {
         "state": "working",
@@ -2130,14 +1448,54 @@
         "action_rvol_min": 0.9,
         "engine_version": "2.5",
         "symbol": "VTRS",
-        "price": 19.290000915527344,
-        "rvol": 1.19,
-        "rs_rating": 96.1,
-        "mcap": 22.47,
-        "scan_ts_utc": "2026-12-18T02:16:47+00:00",
+        "price": 19.600000381469727,
+        "rvol": 1.28,
+        "rs_rating": 95.9,
+        "mcap": 22.63,
+        "scan_ts_utc": "2026-12-19T02:06:12+00:00",
         "action_date": "2026-11-07",
         "triggered_price": 19.91,
         "daily_rvol": 1.66
+    },
+    {
+        "state": "setup",
+        "strategy": "20EMA",
+        "score": 70,
+        "grade": "A",
+        "setups": {
+            "20EMA": 70
+        },
+        "setup_meta": {
+            "20EMA": {
+                "ema20": 47.65,
+                "ema_low_distance_pct": -0.46,
+                "close_location_pct": 99.0,
+                "ema20_slope_5d_pct": 0.65,
+                "score_components": {
+                    "volume_dry_up": 3.3,
+                    "rs_line_improvement": 10.0,
+                    "candle_recovery": 25.0,
+                    "ema_touch_precision": 18.8,
+                    "ema20_slope": 3.3,
+                    "trend_extension": 10.0,
+                    "total": 70
+                }
+            }
+        },
+        "msg": "[20EMA] 셋업 구조 형성",
+        "last_seen": "2026-12-19",
+        "signal_date": "2026-12-17",
+        "entry_trigger": 48.58,
+        "stop_loss": 45.99,
+        "sl": 45.99,
+        "action_rvol_min": 0.9,
+        "engine_version": "2.5",
+        "symbol": "VZ",
+        "price": 48.470001220703125,
+        "rvol": 0.89,
+        "rs_rating": 73.3,
+        "mcap": 207.69,
+        "scan_ts_utc": "2026-12-19T02:06:12+00:00"
     },
     {
         "state": "failed",
@@ -2190,11 +1548,11 @@
         "action_rvol_min": 0.9,
         "engine_version": "2.5",
         "symbol": "WMT",
-        "price": 119.43000030517578,
-        "rvol": 0.95,
-        "rs_rating": 72.2,
-        "mcap": 951.17,
-        "scan_ts_utc": "2026-12-18T02:16:47+00:00",
+        "price": 120.12000274658203,
+        "rvol": 0.98,
+        "rs_rating": 70.1,
+        "mcap": 964.31,
+        "scan_ts_utc": "2026-12-19T02:06:12+00:00",
         "action_date": "2026-11-24",
         "triggered_price": 129.58,
         "daily_rvol": 1.11,
