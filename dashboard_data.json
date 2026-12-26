@@ -25,7 +25,7 @@
             }
         },
         "msg": "[20EMA] 셋업 구조 형성",
-        "last_seen": "2026-12-25",
+        "last_seen": "2026-12-26",
         "signal_date": "2026-12-24",
         "entry_trigger": 293.44,
         "stop_loss": 278.42,
@@ -37,7 +37,7 @@
         "rvol": 0.52,
         "rs_rating": 81.6,
         "mcap": 517.24,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00"
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00"
     },
     {
         "state": "setup",
@@ -65,7 +65,7 @@
             }
         },
         "msg": "[20EMA] 셋업 구조 형성",
-        "last_seen": "2026-12-25",
+        "last_seen": "2026-12-26",
         "signal_date": "2026-12-24",
         "entry_trigger": 185.89,
         "stop_loss": 176.61,
@@ -77,7 +77,7 @@
         "rvol": 0.47,
         "rs_rating": 87.8,
         "mcap": 108.47,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00"
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00"
     },
     {
         "state": "setup",
@@ -105,7 +105,7 @@
             }
         },
         "msg": "[20EMA] 셋업 구조 형성",
-        "last_seen": "2026-12-25",
+        "last_seen": "2026-12-26",
         "signal_date": "2026-12-24",
         "entry_trigger": 318.53,
         "stop_loss": 299.65,
@@ -117,7 +117,7 @@
         "rvol": 0.7,
         "rs_rating": 89.2,
         "mcap": 125.37,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00"
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00"
     },
     {
         "state": "setup",
@@ -145,7 +145,7 @@
             }
         },
         "msg": "[20EMA] 셋업 구조 형성",
-        "last_seen": "2026-12-25",
+        "last_seen": "2026-12-26",
         "signal_date": "2026-12-24",
         "entry_trigger": 287.31,
         "stop_loss": 271.16,
@@ -157,7 +157,7 @@
         "rvol": 0.45,
         "rs_rating": 85.1,
         "mcap": 73.51,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00"
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00"
     },
     {
         "state": "setup",
@@ -185,7 +185,7 @@
             }
         },
         "msg": "[20EMA] 셋업 구조 형성",
-        "last_seen": "2026-12-25",
+        "last_seen": "2026-12-26",
         "signal_date": "2026-12-24",
         "entry_trigger": 265.01,
         "stop_loss": 249.89,
@@ -197,7 +197,7 @@
         "rvol": 0.53,
         "rs_rating": 88.4,
         "mcap": 65.39,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00"
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00"
     },
     {
         "state": "setup",
@@ -237,7 +237,7 @@
         "rvol": 0.51,
         "rs_rating": 90.3,
         "mcap": 796.25,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00"
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00"
     },
     {
         "state": "setup",
@@ -265,7 +265,7 @@
             }
         },
         "msg": "[20EMA] 셋업 구조 형성",
-        "last_seen": "2026-12-25",
+        "last_seen": "2026-12-26",
         "signal_date": "2026-12-24",
         "entry_trigger": 478.64,
         "stop_loss": 454.13,
@@ -277,7 +277,7 @@
         "rvol": 0.51,
         "rs_rating": 91.3,
         "mcap": 257.71,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00"
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00"
     },
     {
         "state": "working",
@@ -317,7 +317,7 @@
         "rvol": 0.6,
         "rs_rating": 96.1,
         "mcap": 296.32,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00",
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00",
         "action_date": "2026-12-17",
         "triggered_price": 204.11,
         "daily_rvol": 1.05
@@ -349,7 +349,7 @@
             }
         },
         "msg": "[MTF] 셋업 구조 형성",
-        "last_seen": "2026-12-25",
+        "last_seen": "2026-12-26",
         "signal_date": "2026-12-24",
         "entry_trigger": 506.18,
         "stop_loss": 433.71,
@@ -361,7 +361,7 @@
         "rvol": 0.67,
         "rs_rating": 95.3,
         "mcap": 167.53,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00"
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00"
     },
     {
         "state": "working",
@@ -401,7 +401,7 @@
         "rvol": 0.55,
         "rs_rating": 97.6,
         "mcap": 45.0,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00",
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00",
         "action_date": "2026-11-24",
         "triggered_price": 256.71,
         "daily_rvol": 1.08
@@ -433,7 +433,7 @@
             }
         },
         "msg": "[MTF] 셋업 구조 형성",
-        "last_seen": "2026-12-25",
+        "last_seen": "2026-12-26",
         "signal_date": "2026-12-24",
         "entry_trigger": 801.54,
         "stop_loss": 730.86,
@@ -445,7 +445,7 @@
         "rvol": 0.65,
         "rs_rating": 93.4,
         "mcap": 28.91,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00"
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00"
     },
     {
         "state": "setup",
@@ -490,7 +490,7 @@
             }
         },
         "msg": "[MTF] 셋업 구조 형성",
-        "last_seen": "2026-12-25",
+        "last_seen": "2026-12-26",
         "signal_date": "2026-12-24",
         "entry_trigger": 384.91,
         "stop_loss": 358.31,
@@ -502,7 +502,7 @@
         "rvol": 0.5,
         "rs_rating": 97.5,
         "mcap": 38.95,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00"
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00"
     },
     {
         "state": "setup",
@@ -547,7 +547,7 @@
             }
         },
         "msg": "[MTF] 셋업 구조 형성",
-        "last_seen": "2026-12-25",
+        "last_seen": "2026-12-26",
         "signal_date": "2026-12-24",
         "entry_trigger": 192.31,
         "stop_loss": 172.56,
@@ -559,7 +559,7 @@
         "rvol": 0.4,
         "rs_rating": 97.3,
         "mcap": 23.47,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00"
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00"
     },
     {
         "state": "working",
@@ -616,7 +616,7 @@
         "rvol": 0.55,
         "rs_rating": 82.4,
         "mcap": 26.14,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00",
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00",
         "action_date": "2026-12-03",
         "triggered_price": 113.48,
         "daily_rvol": 1.27
@@ -648,7 +648,7 @@
             }
         },
         "msg": "[MTF] 셋업 구조 형성",
-        "last_seen": "2026-12-25",
+        "last_seen": "2026-12-26",
         "signal_date": "2026-12-24",
         "entry_trigger": 187.55,
         "stop_loss": 166.73,
@@ -660,7 +660,7 @@
         "rvol": 0.43,
         "rs_rating": 96.9,
         "mcap": 21.11,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00"
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00"
     },
     {
         "state": "setup",
@@ -705,7 +705,7 @@
             }
         },
         "msg": "[MTF] 셋업 구조 형성",
-        "last_seen": "2026-12-25",
+        "last_seen": "2026-12-26",
         "signal_date": "2026-12-24",
         "entry_trigger": 27.36,
         "stop_loss": 25.31,
@@ -717,7 +717,7 @@
         "rvol": 0.59,
         "rs_rating": 80.9,
         "mcap": 97.16,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00"
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00"
     },
     {
         "state": "setup",
@@ -745,7 +745,7 @@
             }
         },
         "msg": "[20EMA] 셋업 구조 형성",
-        "last_seen": "2026-12-25",
+        "last_seen": "2026-12-26",
         "signal_date": "2026-12-24",
         "entry_trigger": 322.87,
         "stop_loss": 303.64,
@@ -757,7 +757,7 @@
         "rvol": 0.49,
         "rs_rating": 88.8,
         "mcap": 115.24,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00"
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00"
     },
     {
         "state": "working",
@@ -797,7 +797,7 @@
         "rvol": 0.39,
         "rs_rating": 95.9,
         "mcap": 17.26,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00",
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00",
         "action_date": "2026-10-06",
         "triggered_price": 310.77,
         "daily_rvol": 1.4
@@ -845,7 +845,7 @@
             }
         },
         "msg": "[MTF] 셋업 구조 형성",
-        "last_seen": "2026-12-25",
+        "last_seen": "2026-12-26",
         "signal_date": "2026-12-24",
         "entry_trigger": 264.21,
         "stop_loss": 237.57,
@@ -857,7 +857,7 @@
         "rvol": 0.48,
         "rs_rating": 96.7,
         "mcap": 267.58,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00"
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00"
     },
     {
         "state": "setup",
@@ -886,7 +886,7 @@
             }
         },
         "msg": "[MTF] 셋업 구조 형성",
-        "last_seen": "2026-12-25",
+        "last_seen": "2026-12-26",
         "signal_date": "2026-12-24",
         "entry_trigger": 133.06,
         "stop_loss": 115.86,
@@ -898,7 +898,7 @@
         "rvol": 1.08,
         "rs_rating": 97.1,
         "mcap": 525.25,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00"
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00"
     },
     {
         "state": "setup",
@@ -926,7 +926,7 @@
             }
         },
         "msg": "[20EMA] 셋업 구조 형성",
-        "last_seen": "2026-12-25",
+        "last_seen": "2026-12-26",
         "signal_date": "2026-12-24",
         "entry_trigger": 228.94,
         "stop_loss": 215.32,
@@ -938,7 +938,7 @@
         "rvol": 0.49,
         "rs_rating": 73.3,
         "mcap": 90.69,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00"
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00"
     },
     {
         "state": "setup",
@@ -967,7 +967,7 @@
             }
         },
         "msg": "[MTF] 셋업 구조 형성",
-        "last_seen": "2026-12-25",
+        "last_seen": "2026-12-26",
         "signal_date": "2026-12-24",
         "entry_trigger": 136.12,
         "stop_loss": 125.3,
@@ -979,7 +979,7 @@
         "rvol": 0.7,
         "rs_rating": 91.9,
         "mcap": 232.75,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00"
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00"
     },
     {
         "state": "working",
@@ -1019,7 +1019,7 @@
         "rvol": 0.5,
         "rs_rating": 83.6,
         "mcap": 27.39,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00",
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00",
         "action_date": "2026-12-05",
         "triggered_price": 152.82,
         "daily_rvol": 0.95
@@ -1051,7 +1051,7 @@
             }
         },
         "msg": "[MTF] 셋업 구조 형성",
-        "last_seen": "2026-12-25",
+        "last_seen": "2026-12-26",
         "signal_date": "2026-12-24",
         "entry_trigger": 375.87,
         "stop_loss": 350.72,
@@ -1063,7 +1063,7 @@
         "rvol": 0.58,
         "rs_rating": 80.1,
         "mcap": 12.45,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00"
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00"
     },
     {
         "state": "working",
@@ -1103,7 +1103,7 @@
         "rvol": 0.43,
         "rs_rating": 78.4,
         "mcap": 43.83,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00",
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00",
         "action_date": "2026-11-17",
         "triggered_price": 121.88,
         "daily_rvol": 1.65
@@ -1134,7 +1134,7 @@
             }
         },
         "msg": "[20EMA] 셋업 구조 형성",
-        "last_seen": "2026-12-25",
+        "last_seen": "2026-12-26",
         "signal_date": "2026-12-24",
         "entry_trigger": 65.0,
         "stop_loss": 61.01,
@@ -1146,7 +1146,7 @@
         "rvol": 0.56,
         "rs_rating": 87.2,
         "mcap": 24.95,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00"
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00"
     },
     {
         "state": "setup",
@@ -1174,7 +1174,7 @@
             }
         },
         "msg": "[20EMA] 셋업 구조 형성",
-        "last_seen": "2026-12-25",
+        "last_seen": "2026-12-26",
         "signal_date": "2026-12-24",
         "entry_trigger": 106.44,
         "stop_loss": 101.69,
@@ -1186,7 +1186,7 @@
         "rvol": 0.48,
         "rs_rating": 89.0,
         "mcap": 61.02,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00"
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00"
     },
     {
         "state": "setup",
@@ -1214,7 +1214,7 @@
             }
         },
         "msg": "[20EMA] 셋업 구조 형성",
-        "last_seen": "2026-12-25",
+        "last_seen": "2026-12-26",
         "signal_date": "2026-12-24",
         "entry_trigger": 204.14,
         "stop_loss": 193.02,
@@ -1226,7 +1226,7 @@
         "rvol": 0.46,
         "rs_rating": 70.4,
         "mcap": 26.2,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00"
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00"
     },
     {
         "state": "setup",
@@ -1254,7 +1254,7 @@
             }
         },
         "msg": "[20EMA] 셋업 구조 형성",
-        "last_seen": "2026-12-25",
+        "last_seen": "2026-12-26",
         "signal_date": "2026-12-24",
         "entry_trigger": 159.54,
         "stop_loss": 150.84,
@@ -1266,7 +1266,7 @@
         "rvol": 0.74,
         "rs_rating": 84.3,
         "mcap": 33.21,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00"
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00"
     },
     {
         "state": "setup",
@@ -1307,7 +1307,7 @@
         "rvol": 0.55,
         "rs_rating": 98.6,
         "mcap": 148.51,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00"
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00"
     },
     {
         "state": "setup",
@@ -1335,7 +1335,7 @@
             }
         },
         "msg": "[VCP] 셋업 구조 형성",
-        "last_seen": "2026-12-25",
+        "last_seen": "2026-12-26",
         "signal_date": "2026-12-24",
         "entry_trigger": 33.24,
         "stop_loss": 31.01,
@@ -1347,10 +1347,10 @@
         "rvol": 0.42,
         "rs_rating": 97.8,
         "mcap": 19.47,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00"
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00"
     },
     {
-        "state": "action",
+        "state": "working",
         "strategy": "20EMA",
         "score": 86,
         "grade": "S",
@@ -1391,7 +1391,7 @@
                 }
             }
         },
-        "msg": "[20EMA] 진입 트리거 돌파 · 일간 RVOL 1.06",
+        "msg": "[20EMA] 진입 구간 통과 · 추세 진행",
         "last_seen": "2026-12-24",
         "signal_date": "2026-12-23",
         "entry_trigger": 226.01,
@@ -1404,7 +1404,7 @@
         "rvol": 0.68,
         "rs_rating": 92.4,
         "mcap": 14.13,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00",
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00",
         "action_date": "2026-12-25",
         "triggered_price": 239.55,
         "daily_rvol": 1.06
@@ -1447,7 +1447,7 @@
         "rvol": 0.75,
         "rs_rating": 87.0,
         "mcap": 67.09,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00",
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00",
         "action_date": "2026-11-03",
         "triggered_price": 1377.66,
         "daily_rvol": 1.07
@@ -1490,7 +1490,7 @@
         "rvol": 0.61,
         "rs_rating": 75.8,
         "mcap": 16.44,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00",
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00",
         "action_date": "2026-10-16",
         "triggered_price": 23.85,
         "daily_rvol": 1.09
@@ -1533,7 +1533,7 @@
         "rvol": 0.45,
         "rs_rating": 92.2,
         "mcap": 52.26,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00"
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00"
     },
     {
         "state": "setup",
@@ -1578,7 +1578,7 @@
             }
         },
         "msg": "[MTF] 셋업 구조 형성",
-        "last_seen": "2026-12-25",
+        "last_seen": "2026-12-26",
         "signal_date": "2026-12-24",
         "entry_trigger": 291.19,
         "stop_loss": 261.73,
@@ -1590,7 +1590,7 @@
         "rvol": 0.57,
         "rs_rating": 80.7,
         "mcap": 268.92,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00"
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00"
     },
     {
         "state": "setup",
@@ -1618,7 +1618,7 @@
             }
         },
         "msg": "[20EMA] 셋업 구조 형성",
-        "last_seen": "2026-12-25",
+        "last_seen": "2026-12-26",
         "signal_date": "2026-12-24",
         "entry_trigger": 182.24,
         "stop_loss": 171.08,
@@ -1630,7 +1630,7 @@
         "rvol": 0.67,
         "rs_rating": 74.3,
         "mcap": 101.65,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00"
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00"
     },
     {
         "state": "setup",
@@ -1659,7 +1659,7 @@
             }
         },
         "msg": "[MTF] 셋업 구조 형성",
-        "last_seen": "2026-12-25",
+        "last_seen": "2026-12-26",
         "signal_date": "2026-12-24",
         "entry_trigger": 733.2,
         "stop_loss": 687.71,
@@ -1671,7 +1671,7 @@
         "rvol": 0.45,
         "rs_rating": 90.9,
         "mcap": 57.68,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00"
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00"
     },
     {
         "state": "setup",
@@ -1699,7 +1699,7 @@
             }
         },
         "msg": "[20EMA] 셋업 구조 형성",
-        "last_seen": "2026-12-25",
+        "last_seen": "2026-12-26",
         "signal_date": "2026-12-24",
         "entry_trigger": 69.43,
         "stop_loss": 65.71,
@@ -1711,7 +1711,7 @@
         "rvol": 0.52,
         "rs_rating": 73.7,
         "mcap": 40.32,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00"
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00"
     },
     {
         "state": "setup",
@@ -1739,7 +1739,7 @@
             }
         },
         "msg": "[20EMA] 셋업 구조 형성",
-        "last_seen": "2026-12-25",
+        "last_seen": "2026-12-26",
         "signal_date": "2026-12-24",
         "entry_trigger": 316.32,
         "stop_loss": 299.84,
@@ -1751,7 +1751,7 @@
         "rvol": 0.64,
         "rs_rating": 94.4,
         "mcap": 64.24,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00"
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00"
     },
     {
         "state": "setup",
@@ -1779,7 +1779,7 @@
             }
         },
         "msg": "[20EMA] 셋업 구조 형성",
-        "last_seen": "2026-12-25",
+        "last_seen": "2026-12-26",
         "signal_date": "2026-12-24",
         "entry_trigger": 198.43,
         "stop_loss": 184.16,
@@ -1791,7 +1791,7 @@
         "rvol": 0.59,
         "rs_rating": 85.9,
         "mcap": 46.55,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00"
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00"
     },
     {
         "state": "setup",
@@ -1819,7 +1819,7 @@
             }
         },
         "msg": "[20EMA] 셋업 구조 형성",
-        "last_seen": "2026-12-25",
+        "last_seen": "2026-12-26",
         "signal_date": "2026-12-24",
         "entry_trigger": 1096.4,
         "stop_loss": 1028.23,
@@ -1831,7 +1831,7 @@
         "rvol": 0.53,
         "rs_rating": 92.8,
         "mcap": 126.18,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00"
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00"
     },
     {
         "state": "working",
@@ -1871,7 +1871,7 @@
         "rvol": 0.63,
         "rs_rating": 82.0,
         "mcap": 128.78,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00",
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00",
         "action_date": "2026-10-30",
         "triggered_price": 76.75,
         "daily_rvol": 1.59
@@ -1903,7 +1903,7 @@
             }
         },
         "msg": "[MTF] 셋업 구조 형성",
-        "last_seen": "2026-12-25",
+        "last_seen": "2026-12-26",
         "signal_date": "2026-12-24",
         "entry_trigger": 1553.66,
         "stop_loss": 1350.09,
@@ -1915,7 +1915,7 @@
         "rvol": 0.6,
         "rs_rating": 82.2,
         "mcap": 70.0,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00"
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00"
     },
     {
         "state": "setup",
@@ -1943,7 +1943,7 @@
             }
         },
         "msg": "[20EMA] 셋업 구조 형성",
-        "last_seen": "2026-12-25",
+        "last_seen": "2026-12-26",
         "signal_date": "2026-12-24",
         "entry_trigger": 255.59,
         "stop_loss": 231.3,
@@ -1955,7 +1955,7 @@
         "rvol": 0.53,
         "rs_rating": 99.0,
         "mcap": 101.5,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00"
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00"
     },
     {
         "state": "setup",
@@ -1983,7 +1983,7 @@
             }
         },
         "msg": "[20EMA] 셋업 구조 형성",
-        "last_seen": "2026-12-25",
+        "last_seen": "2026-12-26",
         "signal_date": "2026-12-24",
         "entry_trigger": 214.72,
         "stop_loss": 202.37,
@@ -1995,7 +1995,7 @@
         "rvol": 0.57,
         "rs_rating": 90.1,
         "mcap": 101.9,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00"
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00"
     },
     {
         "state": "setup",
@@ -2039,7 +2039,7 @@
             }
         },
         "msg": "[20EMA] 셋업 구조 형성",
-        "last_seen": "2026-12-25",
+        "last_seen": "2026-12-26",
         "signal_date": "2026-12-24",
         "entry_trigger": 655.36,
         "stop_loss": 619.45,
@@ -2051,7 +2051,7 @@
         "rvol": 0.38,
         "rs_rating": 79.9,
         "mcap": 46.76,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00"
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00"
     },
     {
         "state": "working",
@@ -2092,7 +2092,7 @@
         "rvol": 0.58,
         "rs_rating": 94.9,
         "mcap": 94.03,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00",
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00",
         "action_date": "2026-12-01",
         "triggered_price": 546.75,
         "daily_rvol": 2.19
@@ -2123,7 +2123,7 @@
             }
         },
         "msg": "[VCP] 셋업 구조 형성",
-        "last_seen": "2026-12-25",
+        "last_seen": "2026-12-26",
         "signal_date": "2026-12-24",
         "entry_trigger": 118.51,
         "stop_loss": 110.08,
@@ -2135,7 +2135,7 @@
         "rvol": 0.61,
         "rs_rating": 86.8,
         "mcap": 63.88,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00"
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00"
     },
     {
         "state": "working",
@@ -2175,7 +2175,7 @@
         "rvol": 0.41,
         "rs_rating": 98.4,
         "mcap": 40.32,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00",
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00",
         "action_date": "2026-12-01",
         "triggered_price": 216.2,
         "daily_rvol": 1.44
@@ -2206,7 +2206,7 @@
             }
         },
         "msg": "[20EMA] 셋업 구조 형성",
-        "last_seen": "2026-12-25",
+        "last_seen": "2026-12-26",
         "signal_date": "2026-12-24",
         "entry_trigger": 91.71,
         "stop_loss": 85.59,
@@ -2218,7 +2218,7 @@
         "rvol": 0.59,
         "rs_rating": 87.4,
         "mcap": 24.9,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00"
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00"
     },
     {
         "state": "working",
@@ -2258,7 +2258,7 @@
         "rvol": 0.57,
         "rs_rating": 98.8,
         "mcap": 411.28,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00",
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00",
         "action_date": "2026-12-17",
         "triggered_price": 455.27,
         "daily_rvol": 1.01
@@ -2302,7 +2302,7 @@
         "rvol": 0.55,
         "rs_rating": 85.5,
         "mcap": 409.07,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00",
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00",
         "action_date": "2026-11-17",
         "triggered_price": 173.02,
         "daily_rvol": 1.52
@@ -2333,7 +2333,7 @@
             }
         },
         "msg": "[20EMA] 셋업 구조 형성",
-        "last_seen": "2026-12-25",
+        "last_seen": "2026-12-26",
         "signal_date": "2026-12-24",
         "entry_trigger": 197.44,
         "stop_loss": 189.35,
@@ -2345,7 +2345,7 @@
         "rvol": 0.29,
         "rs_rating": 94.6,
         "mcap": 21.47,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00"
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00"
     },
     {
         "state": "setup",
@@ -2374,7 +2374,7 @@
             }
         },
         "msg": "[MTF] 셋업 구조 형성",
-        "last_seen": "2026-12-25",
+        "last_seen": "2026-12-26",
         "signal_date": "2026-12-24",
         "entry_trigger": 673.4,
         "stop_loss": 614.03,
@@ -2386,7 +2386,7 @@
         "rvol": 0.6,
         "rs_rating": 81.8,
         "mcap": 100.63,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00"
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00"
     },
     {
         "state": "working",
@@ -2443,7 +2443,7 @@
         "rvol": 0.46,
         "rs_rating": 96.3,
         "mcap": 108.57,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00",
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00",
         "action_date": "2026-11-25",
         "triggered_price": 987.09,
         "daily_rvol": 1.31
@@ -2514,7 +2514,7 @@
             }
         },
         "msg": "[MTF] 셋업 구조 형성",
-        "last_seen": "2026-12-25",
+        "last_seen": "2026-12-26",
         "signal_date": "2026-12-24",
         "entry_trigger": 45.83,
         "stop_loss": 41.69,
@@ -2526,7 +2526,7 @@
         "rvol": 0.52,
         "rs_rating": 96.5,
         "mcap": 31.61,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00"
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00"
     },
     {
         "state": "setup",
@@ -2554,7 +2554,7 @@
             }
         },
         "msg": "[20EMA] 셋업 구조 형성",
-        "last_seen": "2026-12-25",
+        "last_seen": "2026-12-26",
         "signal_date": "2026-12-24",
         "entry_trigger": 159.47,
         "stop_loss": 149.39,
@@ -2566,7 +2566,7 @@
         "rvol": 0.44,
         "rs_rating": 79.7,
         "mcap": 17.7,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00"
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00"
     },
     {
         "state": "failed",
@@ -2607,7 +2607,7 @@
         "rvol": 0.94,
         "rs_rating": 98.2,
         "mcap": 34.65,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00",
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00",
         "failed_date": "2026-12-24"
     },
     {
@@ -2648,7 +2648,7 @@
         "rvol": 0.56,
         "rs_rating": 82.8,
         "mcap": 15.19,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00",
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00",
         "action_date": "2026-10-27",
         "triggered_price": 99.37,
         "daily_rvol": 0.9
@@ -2680,7 +2680,7 @@
             }
         },
         "msg": "[MTF] 셋업 구조 형성",
-        "last_seen": "2026-12-25",
+        "last_seen": "2026-12-26",
         "signal_date": "2026-12-24",
         "entry_trigger": 228.07,
         "stop_loss": 206.69,
@@ -2692,7 +2692,7 @@
         "rvol": 0.74,
         "rs_rating": 83.8,
         "mcap": 16.45,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00"
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00"
     },
     {
         "state": "setup",
@@ -2721,7 +2721,7 @@
             }
         },
         "msg": "[MTF] 셋업 구조 형성",
-        "last_seen": "2026-12-25",
+        "last_seen": "2026-12-26",
         "signal_date": "2026-12-24",
         "entry_trigger": 317.55,
         "stop_loss": 293.45,
@@ -2733,7 +2733,7 @@
         "rvol": 0.64,
         "rs_rating": 95.7,
         "mcap": 67.88,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00"
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00"
     },
     {
         "state": "setup",
@@ -2761,7 +2761,7 @@
             }
         },
         "msg": "[20EMA] 셋업 구조 형성",
-        "last_seen": "2026-12-25",
+        "last_seen": "2026-12-26",
         "signal_date": "2026-12-24",
         "entry_trigger": 63.81,
         "stop_loss": 60.4,
@@ -2773,7 +2773,7 @@
         "rvol": 0.66,
         "rs_rating": 83.9,
         "mcap": 21.99,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00"
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00"
     },
     {
         "state": "setup",
@@ -2813,7 +2813,7 @@
         "rvol": 0.46,
         "rs_rating": 89.4,
         "mcap": 268.37,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00"
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00"
     },
     {
         "state": "setup",
@@ -2841,7 +2841,7 @@
             }
         },
         "msg": "[20EMA] 셋업 구조 형성",
-        "last_seen": "2026-12-25",
+        "last_seen": "2026-12-26",
         "signal_date": "2026-12-24",
         "entry_trigger": 68.86,
         "stop_loss": 63.78,
@@ -2853,7 +2853,7 @@
         "rvol": 0.47,
         "rs_rating": 71.2,
         "mcap": 53.24,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00"
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00"
     },
     {
         "state": "setup",
@@ -2893,7 +2893,7 @@
         "rvol": 0.48,
         "rs_rating": 92.1,
         "mcap": 30.71,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00"
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00"
     },
     {
         "state": "working",
@@ -2933,7 +2933,7 @@
         "rvol": 0.62,
         "rs_rating": 86.3,
         "mcap": 22.45,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00",
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00",
         "action_date": "2026-11-07",
         "triggered_price": 19.91,
         "daily_rvol": 1.66
@@ -2964,7 +2964,7 @@
             }
         },
         "msg": "[20EMA] 셋업 구조 형성",
-        "last_seen": "2026-12-25",
+        "last_seen": "2026-12-26",
         "signal_date": "2026-12-24",
         "entry_trigger": 487.38,
         "stop_loss": 458.37,
@@ -2976,7 +2976,7 @@
         "rvol": 0.36,
         "rs_rating": 70.2,
         "mcap": 47.78,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00"
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00"
     },
     {
         "state": "setup",
@@ -3004,7 +3004,7 @@
             }
         },
         "msg": "[20EMA] 셋업 구조 형성",
-        "last_seen": "2026-12-25",
+        "last_seen": "2026-12-26",
         "signal_date": "2026-12-24",
         "entry_trigger": 118.15,
         "stop_loss": 112.1,
@@ -3016,7 +3016,7 @@
         "rvol": 0.47,
         "rs_rating": 74.5,
         "mcap": 38.78,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00"
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00"
     },
     {
         "state": "setup",
@@ -3044,7 +3044,7 @@
             }
         },
         "msg": "[20EMA] 셋업 구조 형성",
-        "last_seen": "2026-12-25",
+        "last_seen": "2026-12-26",
         "signal_date": "2026-12-24",
         "entry_trigger": 356.84,
         "stop_loss": 334.74,
@@ -3056,6 +3056,6 @@
         "rvol": 0.57,
         "rs_rating": 79.3,
         "mcap": 32.8,
-        "scan_ts_utc": "2026-12-25T03:03:02+00:00"
+        "scan_ts_utc": "2026-12-26T02:57:35+00:00"
     }
 ]
